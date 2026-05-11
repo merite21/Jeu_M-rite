@@ -1,0 +1,75 @@
+* {
+.word-box {
+    font-size: 40px;
+    letter-spacing: 10px;
+    margin-bottom: 20px;
+}
+
+.hint {
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+.letters {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.letter {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 22px;
+    transition: 0.3s;
+}
+
+.letter:hover {
+    background: #38bdf8;
+    transform: scale(1.1);
+}
+
+.message {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.error {
+    color: red;
+}
+
+.success {
+    color: #22c55e;
+}
+
+.hint-btn {
+    margin-top: 20px;
+    background: #9333ea;
+    border: none;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #38bdf8;
+    }
+
+    to {
+        text-shadow: 0 0 30px #38bdf8;
+    }
+}
+
+@media(max-width:600px){
+    .logo {
+        font-size: 40px;
+    }
+
+    .word-box {
+        font-size: 30px;
+    }
+}

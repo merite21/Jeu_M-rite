@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Master</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+    <div class="top-bar">
+        <div>Niveau : <span id="level">1</span></div>
+        <div>Pièces : <span id="coins">0</span></div>
+    </div>
+
+    <div class="word-box" id="wordDisplay"></div>
+
+    <div class="hint">
+        Indice : <span id="hint"></span>
+    </div>
+
+    <div class="letters" id="lettersContainer"></div>
+
+    <div class="message" id="message"></div>
+
+    <button class="hint-btn" onclick="revealLetter()">
+        Utiliser un indice
+    </button>
+
+</div>
+
+<script src="js/game.js"></script>
+</body>
+</html>
